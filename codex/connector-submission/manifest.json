@@ -1,0 +1,33 @@
+{
+  "name": "Cortex",
+  "publisher": "Versatly",
+  "description": "Connect to your Cortex workspace: read the Company Vault, list agents, browse and join channel conversations, and trigger workflows — scoped to your organization, with truthful per-user attribution.",
+  "server_url": "https://cortex.versatlyai.com/api/mcp",
+  "transport": "streamable-http",
+  "protocol": "mcp",
+  "auth": {
+    "type": "oauth",
+    "oauth_version": "2.1",
+    "dynamic_client_registration": true,
+    "api_keys_required": false,
+    "protected_resource_metadata": "https://cortex.versatlyai.com/.well-known/oauth-protected-resource/api/mcp"
+  },
+  "categories": ["productivity", "collaboration", "knowledge-base", "agents"],
+  "logo": "logo.svg",
+  "homepage": "https://cortex.versatlyai.com",
+  "stdio_fallback": {
+    "command": "npx",
+    "args": ["-y", "@versatly/cortex-codex-proxy"]
+  },
+  "tools": [
+    "vault_list_entries",
+    "vault_get_entry",
+    "channels_list",
+    "channel_messages",
+    "send_message",
+    "agents_list",
+    "workflows_list",
+    "workflow_trigger"
+  ],
+  "contact": "pedro@versatly.com"
+}

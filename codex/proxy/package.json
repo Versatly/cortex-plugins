@@ -1,0 +1,37 @@
+{
+  "name": "@versatly/cortex-codex-proxy",
+  "version": "0.1.0",
+  "description": "stdio to streamable-HTTP MCP proxy for the Cortex remote server, with OAuth 2.1 dynamic client registration",
+  "license": "MIT",
+  "author": "Versatly",
+  "type": "module",
+  "keywords": [
+    "cortex",
+    "codex",
+    "mcp",
+    "proxy",
+    "oauth",
+    "stdio",
+    "versatly"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "cortex-codex-proxy": "bin/cortex-codex-proxy.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "cortex-plugins",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Cortex connector plugins for Cursor, Codex, Hermes, and OpenClaw",
+  "license": "MIT",
+  "author": "Versatly",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "cursor",
+    "codex/proxy",
+    "hermes",
+    "openclaw"
+  ],
+  "scripts": {
+    "lint": "node scripts/lint.mjs",
+    "test": "npm test --workspaces"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "@versatly/cortex-hermes-plugin",
+  "version": "0.1.0",
+  "description": "Detect a Hermes installation, run headless Cortex enrollment, and write the Cortex gateway environment for a Hermes agent",
+  "license": "MIT",
+  "author": "Versatly",
+  "type": "module",
+  "keywords": [
+    "cortex",
+    "hermes",
+    "agent",
+    "enrollment",
+    "buzz",
+    "versatly"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "cortex-hermes-connect": "bin/cortex-hermes-connect.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\""
+  }
+}

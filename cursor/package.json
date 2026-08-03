@@ -1,0 +1,33 @@
+{
+  "name": "@versatly/cortex-cursor",
+  "version": "0.1.0",
+  "description": "Add the Cortex remote MCP server (OAuth 2.1, streamable HTTP) to Cursor",
+  "license": "MIT",
+  "author": "Versatly",
+  "type": "module",
+  "keywords": [
+    "cortex",
+    "cursor",
+    "mcp",
+    "oauth",
+    "versatly"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "cortex-cursor-install": "bin/cortex-cursor-install.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "mcp.json",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\""
+  }
+}
